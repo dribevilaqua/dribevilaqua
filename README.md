@@ -1,63 +1,48 @@
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=F76061&center=true&vCenter=true&width=550&lines=Seja+bem-vindo(a)+ao+meu+perfil!" alt="Typing SVG">
-</div>
+<h1 align="center">Olá, eu sou a Andriele! 👋</h1>
 
 <p align="center">
-Estudante de Análise e Desenvolvimento de Sistemas (FATEC) e em Transição de Carreira para TI
+  Administradora e Tecnóloga em ADS (Fatec) | Em transição para Análise de Dados e BI
 </p>
 
 ---
 
 ## 🎯 Sobre mim
 
-- 🎓 **Estudante** de Análise e Desenvolvimento de Sistemas (**FATEC**).
-- 🔄 Em **transição de carreira** para a área de Tecnologia da Informação.
-- 📚 Foco em **Desenvolvimento de Software** e **Engenharia de Software**.
-- 🛠️ Estudando ativamente **Python, Java, JavaScript, Dart, Flutter, Banco de Dados** e **Git**.
-- 🚀 Busco ativamente oportunidades para aplicar e expandir meus conhecimentos em **projetos reais** e desafiadores.
+- 🎓 Tecnóloga em Análise e Desenvolvimento de Sistemas (Fatec Franca) e graduada em Administração (UNIP).
+- 🏛️ Mais de 10 anos de serviço público, trabalhando diariamente com planilhas e dados estatísticos de atendimentos e consultas.
+- 📊 Em transição para **Análise de Dados e BI**: Power BI, Python, estatística e banco de dados.
+- 💻 Base em desenvolvimento: React, Java, Spring Boot e PostgreSQL.
+- 🚀 Aberta a oportunidades de estágio ou posição inicial em Dados.
 
 ---
 
 ## 🛠️ Tecnologias e Ferramentas
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45" alt="Python"/>
-    
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45" height="45" alt="Java"/>
-    
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="45" alt="JavaScript"/>
+**📊 Dados e BI**
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" width="45" height="45" alt="Dart"/>
+<p>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=python,pandas,numpy" />
+</p>
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" width="45" height="45" alt="Flutter"/>
-    
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" height="45" alt="MySQL"/>
-    
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="45" height="45" alt="PostgreSQL"/>
+**💻 Desenvolvimento**
 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" height="45" alt="Git"/>
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" height="45" alt="GitHub"/>
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="45" height="45" alt="Linux"/>
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,js,react,dart,flutter,mysql,postgres,git,github,linux" />
 </p>
 
 ---
 
-<div align="center">
-  <img 
-    src="https://github-readme-stats-custom-five.vercel.app/api/top-langs/?username=dribevilaqua&show_icons=true&theme=dracula&layout=compact&hide_border=true&size_weight=0.5&count_weight=1&langs_count=8&count_private=true" 
-    height="200" 
-    alt="Linguagens Mais Usadas"
-  />
-</div>
+## 📚 Formação complementar
+
+- Power BI e Business Intelligence (mais de 19 h)
+- Formação Plena em Análise e Ciência de Dados (38 h)
 
 ---
-## 📫 Como me encontrar
 
-- 🔗 **LinkedIn:** [Andriele Bevilaqua](https://www.linkedin.com/in/andriele-bevilaqua-4a314b317)
-- 📧 **E-mail:** andrielebevilaqua@gmail.com
-  
----
-<p align="center">✨ Obrigada por visitar meu perfil! ✨</p>
+## 📫 Contato
+
+[LinkedIn](https://www.linkedin.com/in/andriele-bevilaqua-4a314b317/) • [E-mail](mailto:andrielebevilaqua@gmail.com)
 
