@@ -11,8 +11,6 @@
 - 🎓 Tecnóloga em Análise e Desenvolvimento de Sistemas (Fatec Franca) e graduada em Administração (UNIP).
 - 🏛️ Mais de 10 anos de serviço público, trabalhando diariamente com planilhas e dados estatísticos de atendimentos e consultas.
 - 📊 Em transição para **Análise de Dados e BI**: Power BI, Python, estatística e banco de dados.
-- 💻 Base em desenvolvimento: React, Java, Spring Boot e PostgreSQL.
-- 🚀 Aberta a oportunidades de estágio ou posição inicial em Dados.
 
 ---
 
