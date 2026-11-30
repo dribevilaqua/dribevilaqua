@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou a Andriele! 👋</h1>
 
 <p align="center">
-  Administradora e Tecnóloga em ADS (Fatec) | Em transição para Análise de Dados e BI
+  Análise e Desenvolvimento de Sistemas (Fatec Franca) e Administradora | Em transição para Análise de Dados e BI
 </p>
 
 ---
